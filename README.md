@@ -17,7 +17,15 @@
 ---
 
 <div align="center">
+<img width="100%" src="./assets/transit.svg" alt="Animation of a planet crossing a star while its brightness dips"/>
+<sub>What my exoplanet pipeline looks for: a small dip in starlight (illustration).</sub>
+</div>
+
+---
+
+<div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=12,20,24&text=About%20Me&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=Blending+code+and+curiosity" />
 </div>
 
 > ```yaml
@@ -47,6 +55,7 @@
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=24,30,20&text=Projects&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=From+starlight+to+AI+agents" />
 </div>
 
 ### 🔭 Research
@@ -79,6 +88,7 @@
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=20,24,25&text=Skills&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=Tools+I+build+with" />
 
 ### Programming
 
@@ -139,6 +149,7 @@
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=25,30,12&text=Achievements&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=Milestones+so+far" />
 </div>
 
 > - 🏆 **Best Startup Idea**, 2nd Annual Research & Innovation Conclave, KIIT
@@ -150,6 +161,7 @@
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=24,25,30&text=Leadership%20%26%20Activities&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=Where+I+show+up" />
 </div>
 
 > | Role | Organization |
@@ -162,6 +174,7 @@
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=20,12,25&text=Education&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=Where+the+foundation+got+built" />
 </div>
 
 > | Degree / School | Institution | Duration |
@@ -175,7 +188,21 @@
 ---
 
 <div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=6,11,20&text=GitHub%20Activity&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+
+<img src="https://streak-stats.demolab.com?user=DrishaantSarkar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DrishaantSarkar/DrishaantSarkar/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/DrishaantSarkar/DrishaantSarkar/output/snake.svg" alt="Snake eating my contribution graph"/>
+</picture>
+</div>
+
+---
+
+<div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=90&color=gradient&customColorList=12,25,24&text=Connect%20With%20Me&fontSize=28&fontColor=ffffff&fontAlignY=55"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=600&lines=Always+up+for+a+chat" />
 
 <a href="https://www.linkedin.com/in/drishaant-sarkar-910533338/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
